@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-15T08:25:29.933Z",
+  "generatedAt": "2026-12-16T03:53:00.389Z",
   "source": {
     "name": "Blockscout API v2",
     "url": "https://robinhoodchain.blockscout.com/api/v2/tokens/0x9fb3c2D71424122a5886DaC627177385d185DF09/transfers",
@@ -425,10 +425,6 @@
   },
   "history": [
     {
-      "date": "2026-09-16",
-      "transferCount": 0
-    },
-    {
       "date": "2026-09-17",
       "transferCount": 14
     },
@@ -782,6 +778,10 @@
     },
     {
       "date": "2026-12-14",
+      "transferCount": 0
+    },
+    {
+      "date": "2026-12-15",
       "transferCount": 0
     }
   ],
